@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "hacs-apple-ads"
+version = "0.1.0"
+description = "Home Assistant custom integration for Apple Ads campaign metrics"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+  "aiohttp>=3.9",
+  "PyJWT[crypto]>=2.10.1"
+]
+
+[project.optional-dependencies]
+test = [
+  "pytest>=8.0",
+  "pytest-asyncio>=0.23"
+]
+ha-test = [
+  "homeassistant>=2025.1.0",
+  "pytest-homeassistant-custom-component>=0.13.0"
+]
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+pythonpath = ["."]
+testpaths = ["tests"]
+
+[tool.setuptools.packages.find]
+include = ["custom_components*"]
+exclude = ["brands*", "tests*"]

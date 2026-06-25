@@ -1,0 +1,57 @@
+{
+  "config": {
+    "abort": {
+      "already_configured": "This Apple Ads organization is already configured.",
+      "reauth_successful": "Apple Ads authentication was updated successfully."
+    },
+    "error": {
+      "cannot_connect": "Could not connect to Apple Ads. Check the organization ID, key permissions, and Apple Ads API status.",
+      "invalid_auth": "Apple Ads rejected the OAuth credentials or the key is not authorized for this organization."
+    },
+    "step": {
+      "reauth_confirm": {
+        "data": {
+          "client_id": "Client ID",
+          "key_id": "Key ID",
+          "private_key": "Private key PEM",
+          "team_id": "Team ID"
+        },
+        "description": "Enter new Apple Ads OAuth credentials.",
+        "title": "Reauthenticate Apple Ads"
+      },
+      "user": {
+        "data": {
+          "campaign_limit": "Campaign row limit",
+          "client_id": "Client ID",
+          "currency": "Fallback currency",
+          "key_id": "Key ID",
+          "org_id": "Organization ID",
+          "private_key": "Private key PEM",
+          "report_days": "Report window in days",
+          "team_id": "Team ID",
+          "update_interval": "Update interval in minutes"
+        },
+        "description": "Use Apple Ads API OAuth credentials with reporting access.",
+        "title": "Apple Ads"
+      }
+    }
+  },
+  "options": {
+    "error": {
+      "campaign_limit_out_of_range": "Campaign row limit must be between 1 and 1000.",
+      "interval_too_low": "The update interval must be at least 15 minutes.",
+      "report_days_out_of_range": "Report window must be between 1 and 90 days."
+    },
+    "step": {
+      "init": {
+        "data": {
+          "campaign_limit": "Campaign row limit",
+          "currency": "Fallback currency",
+          "report_days": "Report window in days",
+          "update_interval": "Update interval in minutes"
+        },
+        "title": "Apple Ads options"
+      }
+    }
+  }
+}

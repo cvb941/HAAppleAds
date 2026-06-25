@@ -1,0 +1,12 @@
+{
+  "codeowners": ["@cvb941"],
+  "config_flow": true,
+  "documentation": "https://github.com/cvb941/HAAppleAds",
+  "domain": "apple_ads",
+  "integration_type": "service",
+  "iot_class": "cloud_polling",
+  "issue_tracker": "https://github.com/cvb941/HAAppleAds/issues",
+  "name": "Apple Ads",
+  "requirements": ["PyJWT==2.10.1"],
+  "version": "0.1.0"
+}

@@ -1,0 +1,89 @@
+{
+  "data": {
+    "row": [
+      {
+        "total": {
+          "impressions": 1000,
+          "taps": 50,
+          "ttr": 0.05,
+          "avgCPT": {
+            "amount": "0.50",
+            "currency": "EUR"
+          },
+          "avgCPM": {
+            "amount": "25.00",
+            "currency": "EUR"
+          },
+          "localSpend": {
+            "amount": "25.00",
+            "currency": "EUR"
+          },
+          "totalInstalls": 10,
+          "tapInstalls": 8,
+          "viewInstalls": 2,
+          "totalAvgCPI": {
+            "amount": "2.50",
+            "currency": "EUR"
+          },
+          "totalInstallRate": 0.2,
+          "tapInstallRate": 0.16
+        },
+        "metadata": {
+          "campaignId": 111,
+          "campaignName": "Alpha",
+          "campaignStatus": "ENABLED",
+          "servingStatus": "RUNNING",
+          "displayStatus": "RUNNING"
+        }
+      },
+      {
+        "total": {
+          "impressions": 500,
+          "taps": 20,
+          "localSpend": {
+            "amount": "10.00",
+            "currency": "EUR"
+          },
+          "totalInstalls": 4,
+          "tapInstalls": 3,
+          "viewInstalls": 1
+        },
+        "metadata": {
+          "campaignId": 222,
+          "campaignName": "Beta",
+          "campaignStatus": "ENABLED",
+          "servingStatus": "NOT_RUNNING",
+          "displayStatus": "PAUSED"
+        }
+      }
+    ],
+    "grandTotals": {
+      "total": {
+        "impressions": 1500,
+        "taps": 70,
+        "ttr": 0.0467,
+        "avgCPT": {
+          "amount": "0.50",
+          "currency": "EUR"
+        },
+        "avgCPM": {
+          "amount": "23.3333",
+          "currency": "EUR"
+        },
+        "localSpend": {
+          "amount": "35.00",
+          "currency": "EUR"
+        },
+        "totalInstalls": 14,
+        "tapInstalls": 11,
+        "viewInstalls": 3,
+        "totalAvgCPI": {
+          "amount": "2.50",
+          "currency": "EUR"
+        },
+        "totalInstallRate": 0.2,
+        "tapInstallRate": 0.1571
+      }
+    }
+  }
+}

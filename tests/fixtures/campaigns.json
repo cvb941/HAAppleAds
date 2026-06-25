@@ -1,0 +1,28 @@
+{
+  "data": [
+    {
+      "id": 111,
+      "name": "Alpha",
+      "status": "ENABLED",
+      "servingStatus": "RUNNING",
+      "displayStatus": "RUNNING"
+    },
+    {
+      "id": 222,
+      "name": "Beta",
+      "status": "ENABLED",
+      "servingStatus": "NOT_RUNNING",
+      "displayStatus": "PAUSED"
+    },
+    {
+      "id": 333,
+      "name": "Gamma",
+      "status": "PAUSED",
+      "servingStatus": "NOT_RUNNING",
+      "displayStatus": "PAUSED"
+    }
+  ],
+  "pagination": {
+    "totalResults": 3
+  }
+}

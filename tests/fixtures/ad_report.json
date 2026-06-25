@@ -1,0 +1,46 @@
+{
+  "data": {
+    "row": [
+      {
+        "total": {
+          "impressions": 700,
+          "taps": 40,
+          "localSpend": {
+            "amount": "20.00",
+            "currency": "EUR"
+          },
+          "totalInstalls": 8
+        },
+        "metadata": {
+          "campaignId": 111,
+          "adGroupId": 9001,
+          "adId": 7001,
+          "adName": "Default product page",
+          "creativeType": "DEFAULT_PRODUCT_PAGE",
+          "status": "VALID",
+          "displayStatus": "ACTIVE"
+        }
+      },
+      {
+        "total": {
+          "impressions": 200,
+          "taps": 10,
+          "localSpend": {
+            "amount": "5.00",
+            "currency": "EUR"
+          },
+          "totalInstalls": 2
+        },
+        "metadata": {
+          "campaignId": 111,
+          "adGroupId": 9001,
+          "adId": 7002,
+          "adName": "CPP variation",
+          "creativeType": "CUSTOM_PRODUCT_PAGE",
+          "status": "VALID",
+          "displayStatus": "ACTIVE"
+        }
+      }
+    ]
+  }
+}

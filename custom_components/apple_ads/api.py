@@ -8,7 +8,6 @@ import logging
 from typing import Any
 
 from aiohttp import ClientError, ClientSession, ClientTimeout
-import jwt
 
 from .const import (
     API_BASE_URL,
@@ -253,10 +252,7 @@ class AppleAdsApi:
         ):
             return self._access_token
 
-        try:
-            client_secret = self._client_secret(now)
-        except jwt.PyJWTError as err:
-            raise AppleAdsAuthError(f"Could not create client secret: {err}") from err
+        client_secret = self._client_secret(now)
 
         timeout = ClientTimeout(total=API_TIMEOUT_SECONDS)
         try:
@@ -300,6 +296,14 @@ class AppleAdsApi:
 
     def _client_secret(self, issued_at: int) -> str:
         """Create the Apple OAuth client secret JWT."""
+        try:
+            import jwt
+        except ImportError as err:
+            raise AppleAdsAuthError(
+                "PyJWT is not installed; Home Assistant could not load Apple Ads "
+                "requirements"
+            ) from err
+
         payload = {
             "iss": self._team_id,
             "iat": issued_at,
@@ -307,12 +311,15 @@ class AppleAdsApi:
             "aud": "https://appleid.apple.com",
             "sub": self._client_id,
         }
-        return jwt.encode(
-            payload,
-            self._private_key,
-            algorithm="ES256",
-            headers={"kid": self._key_id},
-        )
+        try:
+            return jwt.encode(
+                payload,
+                self._private_key,
+                algorithm="ES256",
+                headers={"kid": self._key_id},
+            )
+        except jwt.PyJWTError as err:
+            raise AppleAdsAuthError(f"Could not create client secret: {err}") from err
 
 
 def parse_apple_ads_metrics(

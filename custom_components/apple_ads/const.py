@@ -4,7 +4,7 @@ from __future__ import annotations
 
 DOMAIN = "apple_ads"
 NAME = "Apple Ads"
-VERSION = "0.1.0"
+VERSION = "0.1.1"
 
 API_BASE_URL = "https://api.searchads.apple.com/api/v5"
 TOKEN_URL = "https://appleid.apple.com/auth/oauth2/token"
